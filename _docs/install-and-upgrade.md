@@ -230,6 +230,7 @@ configuration to get up and running:
 [![Bytesized Hosting logo](/img/logos/bytesized-hosting.svg)](https://bytesized-hosting.com/ 'Bytesized Hosting')
 [![Franz logo](/img/logos/franz.svg)](https://meetfranz.com/ 'Franz')
 [![Rambox logo](/img/logos/rambox.svg)](https://rambox.pro/ 'Rambox')
+[![Weeny Cloud logo](/img/logos/weeny-cloud.svg)](https://weeny.cloud/recipes/the-lounge 'Weeny Cloud')
 
 Please contact these service providers directly if you have any questions or
 encounter any issues on these platforms.
