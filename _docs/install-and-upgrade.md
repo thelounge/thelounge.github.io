@@ -218,6 +218,7 @@ supported (even when hosted on this website), so use them at your own risk:
 - [Gentoo container image](https://github.com/rahilarious/gentoo-containers/tree/main/gentoo-thelounge)
 - [OpenShift Online recipe](https://github.com/pacbard/openshift-thelounge)
 - [Swizzin](https://swizzin.ltd/applications/lounge)
+- [NodeRings one-click VPS deploy](https://noderings.com/deploy/thelounge)
 - [YunoHost app](https://github.com/YunoHost-Apps/thelounge_ynh)
 
 ## Services packaging The Lounge
